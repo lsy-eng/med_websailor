@@ -1,0 +1,14 @@
+MODEL_NAME = 'Qwen2___5-72B-Instruct'
+EMBED_MODEL_PATH = '/data/caojianhuo/0-yuan/HiDiag-Agent/bert-base-chinese'
+CORPUS_DIR = '/data/caojianhuo/0-yuan/HiDiag-Agent/hidialog_agent/data/corpus'
+REACT_LLM_BASE_URL = 'http://10.131.102.131:8868/v1'
+KG_LLM_BASE_URL = 'http://10.131.102.131:8868/v1'
+OPENAI_API_KEY = 'EMPTY'
+NEO4J_URL = 'bolt://172.16.117.6:7687'
+NEO4J_HTTP_URL = 'http://172.16.117.6:7474'
+NEO4J_USER = 'neo4j'
+NEO4J_PASSWORD = 'opensesame'
+KG_TOP_K = 20
+KG_EMBED_MODEL_PATH = EMBED_MODEL_PATH
+KG_EMBED_DEVICE = 'cpu'
+KG_SIMILARITY_CANDIDATE_LIMIT = 500
